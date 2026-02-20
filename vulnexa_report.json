@@ -1,0 +1,1115 @@
+[
+    {
+        "category": "Vulnerable / Outdated Components",
+        "count": 8,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/repo.py",
+                "line": 23,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/repo.py",
+                "line": 27,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 92,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 92,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 92,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 91,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 91,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 91,
+                "severity": "Medium"
+            }
+        ]
+    },
+    {
+        "category": "Missing Input Validation (Express)",
+        "count": 14,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 9,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 9,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 9,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 121,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 121,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 121,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 136,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 8,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 8,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 8,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 120,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 120,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 120,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 135,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "Injection",
+        "count": 30,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 15,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 15,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 23,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 23,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 23,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 27,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 34,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 36,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 62,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 62,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 62,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 62,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 62,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 62,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 97,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 14,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 14,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 22,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 22,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 22,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 26,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 33,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 35,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 61,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 61,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 61,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 61,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 61,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 61,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 96,
+                "severity": "Critical"
+            }
+        ]
+    },
+    {
+        "category": "DOM-based XSS (Frontend)",
+        "count": 6,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 19,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 153,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 153,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 18,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 152,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 152,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "Software / Data Integrity Failures",
+        "count": 14,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 27,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 34,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 36,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 62,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 97,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 97,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 97,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 26,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 33,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 35,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 61,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 96,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 96,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 96,
+                "severity": "Critical"
+            }
+        ]
+    },
+    {
+        "category": "Cryptographic Failures",
+        "count": 12,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 49,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 51,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 87,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 87,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 87,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 87,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 48,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 50,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 86,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 86,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 86,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 86,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "Broken Access Control",
+        "count": 8,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 67,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 67,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 67,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 67,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 66,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 66,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 66,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 66,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "Security Misconfiguration",
+        "count": 8,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 72,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 72,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 72,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 72,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 71,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 71,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 71,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 71,
+                "severity": "Medium"
+            }
+        ]
+    },
+    {
+        "category": "Insecure Design",
+        "count": 8,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 77,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 77,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 77,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 77,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 76,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 76,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 76,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 76,
+                "severity": "Medium"
+            }
+        ]
+    },
+    {
+        "category": "Authentication Failures",
+        "count": 8,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 82,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 82,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 82,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 82,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 81,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 81,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 81,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 81,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "Logging Failures",
+        "count": 6,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 102,
+                "severity": "Low"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 102,
+                "severity": "Low"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 102,
+                "severity": "Low"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 101,
+                "severity": "Low"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 101,
+                "severity": "Low"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 101,
+                "severity": "Low"
+            }
+        ]
+    },
+    {
+        "category": "Server-Side Request Forgery (SSRF)",
+        "count": 10,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 107,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 107,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 107,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 107,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 173,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 106,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 106,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 106,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 106,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 172,
+                "severity": "Critical"
+            }
+        ]
+    },
+    {
+        "category": "Missing CSRF Protection",
+        "count": 8,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 107,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 173,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 173,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 173,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 106,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 172,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 172,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 172,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "NoSQL Injection (MongoDB)",
+        "count": 12,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 116,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 116,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 116,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 116,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 116,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 116,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 115,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 115,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 115,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 115,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 115,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 115,
+                "severity": "Critical"
+            }
+        ]
+    },
+    {
+        "category": "Insecure JWT Handling",
+        "count": 4,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 126,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 126,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 125,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 125,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "Hardcoded JWT Secret",
+        "count": 6,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 131,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 131,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 131,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 130,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 130,
+                "severity": "Critical"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 130,
+                "severity": "Critical"
+            }
+        ]
+    },
+    {
+        "category": "Mass Assignment",
+        "count": 4,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 136,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 136,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 135,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 135,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "Insecure CORS Configuration",
+        "count": 6,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 141,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 141,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 141,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 140,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 140,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 140,
+                "severity": "Medium"
+            }
+        ]
+    },
+    {
+        "category": "Unrestricted File Upload",
+        "count": 6,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 146,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 146,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 146,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 145,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 145,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 145,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "Client-Side Authentication Bypass",
+        "count": 4,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 158,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 158,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 157,
+                "severity": "High"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 157,
+                "severity": "High"
+            }
+        ]
+    },
+    {
+        "category": "Insecure Storage of Sensitive Data",
+        "count": 4,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 163,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 163,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 162,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 162,
+                "severity": "Medium"
+            }
+        ]
+    },
+    {
+        "category": "Open Redirect (Next.js)",
+        "count": 6,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 168,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 168,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/app.py",
+                "line": 168,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 167,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 167,
+                "severity": "Medium"
+            },
+            {
+                "filename": "cloned_repo/backend/services/scanner.py",
+                "line": 167,
+                "severity": "Medium"
+            }
+        ]
+    },
+    {
+        "category": "Missing Strict Mode",
+        "count": 3,
+        "occurrences": [
+            {
+                "filename": "cloned_repo/vulnexa-dashboard/tailwind.config.js",
+                "line": null,
+                "severity": "Low"
+            },
+            {
+                "filename": "cloned_repo/vulnexa-dashboard/eslint.config.js",
+                "line": null,
+                "severity": "Low"
+            },
+            {
+                "filename": "cloned_repo/vulnexa-dashboard/postcss.config.js",
+                "line": null,
+                "severity": "Low"
+            }
+        ]
+    }
+]
